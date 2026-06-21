@@ -1,0 +1,16 @@
+{
+  "name": "mdgraph",
+  "version-string": "0.1.0",
+  "description": "Local-first, high-performance Markdown knowledge graph engine",
+  "homepage": "https://github.com/mdgraph/mdgraph",
+  "license": "MIT",
+  "dependencies": [
+    "md4c",
+    "lmdb",
+    "xxhash",
+    "unordered-dense",
+    "gtest",
+    "cli11",
+    "nlohmann-json"
+  ]
+}

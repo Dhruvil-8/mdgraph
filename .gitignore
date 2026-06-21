@@ -1,0 +1,44 @@
+# Build outputs
+build/
+out/
+
+# vcpkg installed packages
+vcpkg_installed/
+
+# IDE/editor files
+.vs/
+.vscode/settings.json
+.cache/
+*.swp
+*.swo
+*~
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# Synthetic test vaults
+synthetic_vault*/
+
+# LMDB data files
+*.mdb
+.mdgraph/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Test artifacts
+Testing/
